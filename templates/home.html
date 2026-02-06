@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PrepWise</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>PrepWise</h1>
+        <nav>
+            <a href="/inventory">Inventory</a>
+            <a href="/recipes">Recipes</a>
+            <a href="/meal-plan">Meal Plan</a>
+            <a href="/shopping-list">Shopping List</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Welcome back</h2>
+        <p>Your kitchen, organized.</p>
+
+        <button id="testButton">Click me</button>
+        <p id="output"></p>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

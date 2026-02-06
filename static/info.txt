@@ -1,0 +1,12 @@
+What typically goes into static/
+CSS — styling for your pages
+Example: static/styles.css
+
+JavaScript — interactive behavior
+Example: static/app.js
+
+Images — icons, logos, UI graphics
+Example: static/logo.png
+
+Fonts — if you use custom fonts
+Example: static/fonts/Inter-Regular.woff2
